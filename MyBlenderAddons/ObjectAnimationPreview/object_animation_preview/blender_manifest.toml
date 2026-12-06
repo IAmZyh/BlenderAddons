@@ -1,0 +1,10 @@
+schema_version = "1.0.0"
+id = "object_animation_preview"
+version = "1.2.0"
+name = "物体动画效果预览"
+tagline = "Preview sampled mesh and armature poses in the 3D Viewport"
+maintainer = "Object Animation Preview contributors"
+type = "add-on"
+tags = ["Animation", "3D View"]
+blender_version_min = "4.2.0"
+license = ["SPDX:GPL-3.0-or-later"]

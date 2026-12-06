@@ -1,0 +1,5 @@
+VMC_TEST_DUMMY_MMR
+给DUMMY骨骼创建控制器需要的映射
+
+VMC_TEST_DUMMY_to_MMR_FK（IK）
+把动作映射到控制器上（IK或FK）
